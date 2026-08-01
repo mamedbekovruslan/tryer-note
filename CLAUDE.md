@@ -27,9 +27,10 @@ Notion-подобный блочный редактор заметок. Single-u
 
 ```
 src/
-  App.tsx        — корневой компонент
-  main.tsx       — точка входа, подключает global.css
-  global.css     — базовые стили и CSS-переменные (light/dark)
+  App.tsx           — корневой компонент
+  main.tsx          — точка входа, подключает styles/global.css
+  styles/
+    global.css      — базовые стили и CSS-переменные (light/dark)
 docs/
   history/       — ADR, записи архитектурных решений
 ```
