@@ -1,5 +1,6 @@
 import { LayoutWrapper } from "./LayoutWrapper";
 import { PageTree } from "../domains/pages/ui/PageTree";
+import { PageContent } from "../domains/pages/ui/PageContent";
 import { useActivePage } from "../domains/pages/model/useActivePage";
 
 const samplePages = [
@@ -23,9 +24,9 @@ function App() {
         />
       }
     >
-      <p className="p-4 text-sm text-muted-foreground">
-        {activePage?.content}
-      </p>
+      {activePage && (
+        <PageContent title={activePage.title} content={activePage.content} />
+      )}
     </LayoutWrapper>
   );
 }
